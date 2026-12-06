@@ -23,17 +23,17 @@ class Engineer:
 
 ---
 
-## 🚀 About Me
+## About Me
 
-- 🛰️ I build **production LLM systems**: RAG platforms, model serving, guardrails and cost aware LLM routing
-- 🏢 At **ACT Fibernet** I built a RAG assistant from scratch that **200 network operations engineers** use every day
-- ⚡ Tuned serving with vLLM and llama.cpp to cut **GPU memory 40%** and go from **2 to 20 concurrent users** on the same hardware
-- 🛡️ Deep into **AI agent safety**: catching harmful tool calls before an agent gets to run them
-- 🎓 B.Tech, Electronics and Instrumentation @ **NIT Agartala** (2022 to 2026)
+- I build **production LLM systems**: RAG platforms, model serving, guardrails and cost aware LLM routing
+- At **ACT Fibernet** I built a RAG assistant from scratch that **200 network operations engineers** use every day
+- Tuned serving with vLLM and llama.cpp to cut **GPU memory 40%** and go from **2 to 20 concurrent users** on the same hardware
+- Deep into **AI agent safety**: catching harmful tool calls before an agent gets to run them
+- B.Tech, Electronics and Instrumentation @ **NIT Agartala** (2022 to 2026)
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**
 
@@ -71,49 +71,49 @@ class Engineer:
 
 ---
 
-## 💡 Featured Projects
+## Featured Projects
 
-### 🛡️ [AgentGuard](https://github.com/AnshumanDas001/AgentGuard)
+### [AgentGuard](https://github.com/AnshumanDas001/AgentGuard)
 A safety monitor that checks every tool call an LLM agent proposes **before it runs**, then allows it, asks a human, or blocks it.
 - Benchmarked regex rules, a fine tuned **DeBERTa** classifier and **LLM judges** on 257 held out actions
 - A cheap to strong judge cascade let the agent finish **94% of normal tasks** with nobody to ask and stopped **all 50 sabotage attempts**
 - On 196 MonitoringBench attacks it caught **63.3% at 1% false positives**, beating the published GPT-5 result (60.2%)
 - **Stack:** Python · DeBERTa · Docker · Claude API · OpenRouter · Streamlit
 
-### 💸 [ThriftLLM](https://github.com/AnshumanDas001/llm-router) · [Live Demo](https://thriftllm-582468287136.asia-south1.run.app/)
+### [ThriftLLM](https://github.com/AnshumanDas001/llm-router) · [Live Demo](https://thriftllm-582468287136.asia-south1.run.app/)
 An OpenAI compatible LLM gateway that sends each prompt to the cheapest model likely to get it right, checks the answer, and escalates only when the check fails.
 - **82% cheaper** than a frontier model on a 116 query benchmark, with all 76 graded answers correct
 - Rates prompt difficulty in **~7 ms** with k-NN over sentence embeddings, no LLM call needed
 - A logprob gate plus a cheap judge catches **94% of wrong answers** before escalating
 - **Stack:** Python · FastAPI · LiteLLM · Sentence Transformers · Turso · Google Cloud Run
 
-### 🐝 [Synthetic User Swarm](https://github.com/AnshumanDas001/synthetic-user-swarm)
+### [Synthetic User Swarm](https://github.com/AnshumanDas001/synthetic-user-swarm)
 Launches **10 to 100 LLM driven personas** at a live website in parallel and turns where they struggle into a ranked list of usability issues.
 - **No evidence, no issue:** every reported problem must cite recorded steps, screenshots or quotes
 - Runs a full session for about **$0.01** on a small model
 - **Stack:** Python · FastAPI · Playwright · Pydantic · SQLite
 
-### 🚦 [Event Plan Optima](https://github.com/AnshumanDas001/EventPlanOptima) · [Live Demo](https://sweet-ganache-a1c701.netlify.app/)
+### [Event Plan Optima](https://github.com/AnshumanDas001/EventPlanOptima) · [Live Demo](https://sweet-ganache-a1c701.netlify.app/)
 Traffic congestion forecasting for Bengaluru Traffic Police, built on **8,173 real event records**. Interpretable ML models that run fully in the browser.
 - **Stack:** JavaScript · Machine Learning
 
 ---
 
-## 💼 Experience
+## Experience
 
 - **Management Trainee, Technology @ ACT Fibernet** (Jan 2026 to now): production RAG, LLM serving, a two layer guardrails service (Llama Guard + fine tuned DistilBERT), and RBAC down to each vector collection
 - **Summer Intern @ Texas Instruments** (May to Jul 2025): Python + Jenkins CI for hardware validation, test turnaround cut by **66%**
 
 ---
 
-## 🏅 Achievements
+## Achievements
 
-- 🏆 **LeetCode Knight**, rating 1898 (top 4.42% globally), 600+ problems solved
-- 🥇 **Flipkart GRiD 8**: top 5% of 30,000+ participants
+- **LeetCode Knight**, rating 1898 (top 4.42% globally), 600+ problems solved
+- **Flipkart GRiD 8**: top 5% of 30,000+ participants
 
 ---
 
-## 📈 GitHub Stats
+## GitHub Stats
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AnshumanDas001&theme=tokyonight" height="170" alt="GitHub Stats" />
